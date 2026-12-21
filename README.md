@@ -7,7 +7,7 @@ I'm passionate about building practical applications using **Generative AI, Mach
 ## 🛠️ Tech Stack
 
 - **Languages:** Python, Java, SQL
-- **Backend:** FastAPI, REST APIs, Webhooks, PostgreSQL, MySQL, SQLAlchemy
+- **Backend:** FastAPI, REST APIs, Webhooks, PostgreSQL, MySQL
 - **Machine Learning:** Scikit-learn, Pandas, NumPy
 - **Generative AI:** LLM APIs (Gemini, Groq), RAG, LangChain, Embeddings, FAISS
 - **Tools:** Git, GitHub, Docker, Render, VS Code, Jupyter Notebook
